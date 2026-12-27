@@ -110,11 +110,10 @@ Navigate to **App Store Connect → App Privacy** and declare:
 
 ## EAS Submit — Fields to Fill
 
-Before running `eas submit --platform ios --profile production`, fill in `eas.json`:
+Before running `eas submit --platform ios --profile production`, fill in `eas.json` and provide your Apple ID without committing it: export `EXPO_APPLE_ID=YOUR_APPLE_ID_EMAIL` in your shell (or leave it unset and EAS will prompt for it):
 
 ```json
 "ios": {
-  "appleId": "wkliwk@gmail.com",
   "ascAppId": "<get from App Store Connect → App Information → Apple ID>",
   "appleTeamId": "<get from developer.apple.com → Membership → Team ID>"
 }

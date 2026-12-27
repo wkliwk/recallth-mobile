@@ -22,7 +22,7 @@ Low-fidelity wireframes for all 6 core screens.
 The master HTML lives at `../recallth-mobile-design-v1.html`. Open it directly in a browser to view all 9 frames at once, OR run:
 
 ```bash
-cd /Users/ricky/Dev/recallth-mobile
+cd <path-to>/recallth-mobile  # repository root
 npm i -D playwright
 npx playwright install chromium
 node design/export-screenshots.mjs
