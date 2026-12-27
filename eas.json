@@ -36,7 +36,6 @@
   "submit": {
     "production": {
       "ios": {
-        "appleId": "wkliwk@gmail.com",
         "ascAppId": "FILL_IN_APP_STORE_CONNECT_APP_ID",
         "appleTeamId": "FILL_IN_APPLE_TEAM_ID"
       },
